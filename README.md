@@ -36,18 +36,18 @@ Laravel と React / TypeScript で Web アプリを開発しています。
 
 <table>
   <tr>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts" width="48" alt="TypeScript" /><br>TypeScript</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=react" width="48" alt="React" /><br>React</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nextjs" width="48" alt="Next.js" /><br>Next.js</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vite" width="48" alt="Vite" /><br>Vite</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=tailwind" width="48" alt="Tailwind CSS" /><br>Tailwind</td>
+    <td align="center" width="96"><img src="icons/html.svg" width="48" alt="HTML5" /><br>HTML5</td>
+    <td align="center" width="96"><img src="icons/css.svg" width="48" alt="CSS3" /><br>CSS3</td>
+    <td align="center" width="96"><img src="icons/js.svg" width="48" alt="JavaScript" /><br>JavaScript</td>
+    <td align="center" width="96"><img src="icons/sass.svg" width="48" alt="Sass" /><br>Sass</td>
+    <td align="center" width="96"><img src="icons/tailwind.svg" width="48" alt="Tailwind CSS" /><br>Tailwind</td>
   </tr>
   <tr>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript" /><br>JavaScript</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML5" /><br>HTML5</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS3" /><br>CSS3</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=sass" width="48" alt="Sass" /><br>Sass</td>
-    <td></td>
+    <td align="center" width="96"><img src="icons/ts.svg" width="48" alt="TypeScript" /><br>TypeScript</td>
+    <td align="center" width="96"><img src="icons/react.svg" width="48" alt="React" /><br>React</td>
+    <td align="center" width="96"><img src="icons/vite.svg" width="48" alt="Vite" /><br>Vite</td>
+    <td align="center" width="96"><img src="icons/nextjs.svg" width="48" alt="Next.js" /><br>Next.js</td>
+    <td align="center" width="96"><img src="icons/vitest.svg" width="48" alt="Vitest" /><br>Vitest</td>
   </tr>
 </table>
 
@@ -55,11 +55,18 @@ Laravel と React / TypeScript で Web アプリを開発しています。
 
 <table>
   <tr>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=php" width="48" alt="PHP" /><br>PHP</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=laravel" width="48" alt="Laravel" /><br>Laravel</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nodejs" width="48" alt="Node.js" /><br>Node.js</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mysql" width="48" alt="MySQL" /><br>MySQL</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=firebase" width="48" alt="Firebase" /><br>Firebase</td>
+    <td align="center" width="96"><img src="icons/php.svg" width="48" alt="PHP" /><br>PHP</td>
+    <td align="center" width="96"><img src="icons/mysql.svg" width="48" alt="MySQL" /><br>MySQL</td>
+    <td align="center" width="96"><img src="icons/laravel.svg" width="48" alt="Laravel" /><br>Laravel</td>
+    <td align="center" width="96"><img src="icons/postgres.svg" width="48" alt="PostgreSQL" /><br>PostgreSQL</td>
+    <td align="center" width="96"><img src="icons/firebase.svg" width="48" alt="Firebase" /><br>Firebase</td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="icons/nodejs.svg" width="48" alt="Node.js" /><br>Node.js</td>
+    <td align="center" width="96"><img src="icons/redis.svg" width="48" alt="Redis" /><br>Redis</td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
 
@@ -67,35 +74,43 @@ Laravel と React / TypeScript で Web アプリを開発しています。
 
 <table>
   <tr>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=docker" width="48" alt="Docker" /><br>Docker</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=githubactions" width="48" alt="GitHub Actions" /><br>Actions</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=aws" width="48" alt="AWS" /><br>AWS</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=linux" width="48" alt="Linux" /><br>Linux</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git" /><br>Git</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=figma" width="48" alt="Figma" /><br>Figma</td>
+    <td align="center" width="96"><img src="icons/vscode.svg" width="48" alt="VS Code" /><br>VS Code</td>
+    <td align="center" width="96"><img src="icons/git.svg" width="48" alt="Git" /><br>Git</td>
+    <td align="center" width="96"><img src="icons/figma.svg" width="48" alt="Figma" /><br>Figma</td>
+    <td align="center" width="96"><img src="icons/pnpm.svg" width="48" alt="pnpm" /><br>pnpm</td>
+    <td align="center" width="96"><img src="icons/linux.svg" width="48" alt="Linux" /><br>Linux</td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="icons/docker.svg" width="48" alt="Docker" /><br>Docker</td>
+    <td align="center" width="96"><img src="icons/githubactions.svg" width="48" alt="GitHub Actions" /><br>Actions</td>
+    <td align="center" width="96"><img src="icons/aws.svg" width="48" alt="AWS" /><br>AWS</td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rereika&theme=github" alt="profile details" />
+<p>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rereika&theme=default&bg_color=f4f4f6&border_color=e4e2e2&title_color=24292f&text_color=24292f&icon_color=d7827e&chart_color=56949f" width="604" alt="profile details" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rereika&theme=github" width="49%" alt="top languages by repo" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rereika&theme=github" width="49%" alt="top languages by commit" />
+<p>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rereika&theme=default&bg_color=f4f4f6&border_color=e4e2e2&title_color=24292f&text_color=24292f&icon_color=d7827e&chart_color=56949f" width="300" alt="top languages by repo" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rereika&theme=default&bg_color=f4f4f6&border_color=e4e2e2&title_color=24292f&text_color=24292f&icon_color=d7827e&chart_color=56949f" width="300" alt="top languages by commit" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rereika&theme=github" width="49%" alt="stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rereika&theme=github&utcOffset=9" width="49%" alt="productive time" />
+<p>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rereika&theme=default&bg_color=f4f4f6&border_color=e4e2e2&title_color=24292f&text_color=24292f&icon_color=d7827e&chart_color=56949f" width="300" alt="stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rereika&theme=default&bg_color=f4f4f6&border_color=e4e2e2&title_color=24292f&text_color=24292f&icon_color=d7827e&chart_color=56949f&utcOffset=9" width="300" alt="productive time" />
 </p>
 
 ## 📝 Articles
 
 学んだことを Qiita で発信しています → **[qiita.com/_reika0807](https://qiita.com/_reika0807)**
 
-<a href="https://qiita.com/_reika0807"><img src="https://qiita-badge.apiapi.app/s/_reika0807/posts.svg" alt="Qiita posts" /></a>
-<a href="https://qiita.com/_reika0807"><img src="https://qiita-badge.apiapi.app/s/_reika0807/contributions.svg" alt="Qiita contributions" /></a>
-<a href="https://qiita.com/_reika0807"><img src="https://qiita-badge.apiapi.app/s/_reika0807/followers.svg" alt="Qiita followers" /></a>
+<p align="center">
+  <a href="https://qiita.com/_reika0807"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fqiita.com%2Fapi%2Fv2%2Fusers%2F_reika0807&query=%24.items_count&label=posts&logo=qiita&logoColor=white&labelColor=191724&color=ebbcba&style=flat-square" alt="Qiita posts" /></a>
+  <a href="https://qiita.com/_reika0807"><img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fqiita-badge.apiapi.app%2Fs%2F_reika0807%2Fcontributions.svg&query=substring-after(%2F%2F*%5Blocal-name()%3D%27title%27%5D%2C%20%27%3A%20%27)&label=contributions&logo=qiita&logoColor=white&labelColor=191724&color=9ccfd8&style=flat-square" alt="Qiita contributions" /></a>
+  <a href="https://qiita.com/_reika0807"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fqiita.com%2Fapi%2Fv2%2Fusers%2F_reika0807&query=%24.followers_count&label=followers&logo=qiita&logoColor=white&labelColor=191724&color=c4a7e7&style=flat-square" alt="Qiita followers" /></a>
+</p>
